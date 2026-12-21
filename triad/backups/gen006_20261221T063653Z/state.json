@@ -1,0 +1,47 @@
+{
+  "version": "TRIAD 3.0",
+  "generation_completed": 6,
+  "next_generation": 7,
+  "status": "idle",
+  "real_store_connected": false,
+  "approvals": {
+    "real_store_operation": false,
+    "spending": false,
+    "external_publish": false,
+    "scheduler_or_daemon": false
+  },
+  "capability": {
+    "A": "未評価",
+    "B": "未評価",
+    "C": "未評価"
+  },
+  "heads": {
+    "predictions": {
+      "count": 19,
+      "hash": "ed6aecbca22dfbb090ce18bb16bac72b7366525be0b6fb900c41453f4aaba128"
+    },
+    "experiments": {
+      "count": 2,
+      "hash": "c7f0409f5ef34d8904b1a7b43b5346d947c04e867d170cea1a07beff6606a96c"
+    },
+    "actual_results": {
+      "count": 0,
+      "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "carry_over": [
+    "第6世代の採用案は『販売価格を18,000円→19,000円』。結果は仮想のみで未検証",
+    "実測が無いため能力値は未評価のまま",
+    "次世代は実店舗データの接続(承認制)か、承認を得た小規模な実測が必要",
+    "広告費の効果は根拠がなくモデル化できていない"
+  ],
+  "gen5_virtual_record": {
+    "price": 18000,
+    "customers": 160,
+    "sold": 14,
+    "ad": 10000,
+    "profit": 172000,
+    "virtual": true
+  },
+  "note": "第5世代は仮想記録のみ。実測は存在しない。"
+}
